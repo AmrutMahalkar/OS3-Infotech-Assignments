@@ -218,9 +218,3 @@ ruff check .
 
 ---
 
-## 12. Attribution and License
-
-This project is adapted and extended from the reference repository:
-- **Original Repository**: [kamalakar-py/langchain-rag-chatbot](https://github.com/kamalakar-py/langchain-rag-chatbot)
-- **Original Author**: **Kamalakar Marthineni** ([Portfolio](https://kamalakar-dev.vercel.app))
-- **License**: The upstream reference repository did not include a separate `LICENSE` file; original author attribution is preserved here in full.
