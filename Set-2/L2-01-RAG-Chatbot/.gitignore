@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Vector DB (rebuilt locally)
+chroma_db/
+
+# Uploads users add
+uploads/
+
+# Caches
+.pytest_cache/
+.ruff_cache/
+
+# Personal study notes (keep locally only)
+INTERVIEW_GUIDE.md
+LEARNING_PATH.md
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
