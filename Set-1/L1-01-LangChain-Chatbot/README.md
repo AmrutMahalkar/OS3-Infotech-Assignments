@@ -4,7 +4,6 @@
 
 **GroqFlow Chat (`L1-01-LangChain-Chatbot`)** is a modular, streaming AI chatbot web application built with **LangChain**, **Groq**, and **Streamlit**. It separates configuration, conversational chain orchestration, and logging inside `src/` from the Streamlit UI layer in `app.py`, making the core logic testable and easy to maintain.
 
-*(Adapted from the MIT-licensed `langchain-groq-chatbot` project; original copyright attribution is preserved in [LICENSE](LICENSE).)*
 
 ## 2. Key Features
 
