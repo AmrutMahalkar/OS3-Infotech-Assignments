@@ -4,7 +4,6 @@ End-to-end AI email productivity application built with **FastAPI**, **Streamlit
 
 - **Author / Assignment Submission:** [Amrut Mahalkar](https://github.com/AmrutMahalkar)
 - **Repository:** [OS3-Infotech-Assignments](https://github.com/AmrutMahalkar/OS3-Infotech-Assignments) (`Set-3/L3-02-Intelligent-Email-Assistant/`)
-- **Upstream Project Attribution:** Adapted from [Nidhish-Balasubramanya/Intelligent-Email-Assistant](https://github.com/Nidhish-Balasubramanya/Intelligent-Email-Assistant) under the MIT License (`Copyright (c) 2025 Nidhish`).
 
 ---
 
@@ -279,8 +278,3 @@ ruff check .
 - **Test Coverage (`tests/test_backend_api.py`):** Health/root endpoints, idempotent mock inbox loading, email categorization and action-item persistence in SQLite, graceful `503` response when `GEMINI_API_KEY` is missing, agent queries (`summarize`, `tasks`, `reply`, inbox-wide `__inbox__`, invalid `prompt_type` `400`), Draft CRUD, Prompt CRUD, and default SQLite URL verification.
 - **Live Gemini Requests:** To execute live AI categorization, summarization, and draft generation against Google Gemini, configure a valid `GEMINI_API_KEY` in `.env`. Without a key configured, endpoints return HTTP `503` cleanly without exposing credentials.
 
----
-
-## 13. License & Attribution
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for the full text (`Copyright (c) 2025 Nidhish`).
