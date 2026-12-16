@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+SQLAlchemy
+python-dotenv
+requests
+google-generativeai
+streamlit
+psycopg2-binary
+python-dateutil
